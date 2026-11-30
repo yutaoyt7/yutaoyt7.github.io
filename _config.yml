@@ -23,7 +23,7 @@ repository               : "yutaoyt7/yutaoyt7.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "portrait.jpg"
   name             : "Tao Yu"
   pronouns         : # example: "she/her"  
   bio              : 
