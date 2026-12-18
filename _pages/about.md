@@ -14,11 +14,11 @@ My research interests lie in **online algorithms** and **graph algorithms**. A c
 ## Preprints
 - **Settling the Query Complexity of Weighted Stochastic Matching**  
 Mahsa Derakhshan, Andisheh Ghasemi, Tao Yu  
-**Under Submission**
+[arXiv](https://arxiv.org/abs/2612.26918)
 
 - **Ranking Beats 1-1/e on General Graphs**  
 Mahsa Derakhshan, Tao Yu  
-**Under Submission**
+[arXiv](https://arxiv.org/abs/2612.27531)
 
 - **Improved Bounds for Online Matching on General Graphs with Batched Edge Arrivals**  
 Mahsa Derakhshan, Tao Yu  
